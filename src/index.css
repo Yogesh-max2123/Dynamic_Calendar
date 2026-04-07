@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.theme-frost { --theme-bg: #F0F4F8; --theme-accent: #5C7CFA; --theme-weekend: #E2E8F0; --theme-accent-light: #DBE4FF; }
+
+.theme-blush { --theme-bg: #FFF5F5; --theme-accent: #F06595; --theme-weekend: #FFE3E3; --theme-accent-light: #FFDEEB; }
+
+.theme-mint { --theme-bg: #F4FCF5; --theme-accent: #40C057; --theme-weekend: #EBFBEE; --theme-accent-light: #D3F9D8; }
+
+.theme-lilac { --theme-bg: #F8F5FA; --theme-accent: #845EF7; --theme-weekend: #F3F0F5; --theme-accent-light: #E5DBFF; }
+
+.theme-breeze { --theme-bg: #E3FAFC; --theme-accent: #15AABF; --theme-weekend: #C5F6FA; --theme-accent-light: #99E9F2; }
+
+.theme-sun { --theme-bg: #FFF9DB; --theme-accent: #FCC419; --theme-weekend: #FFF3BF; --theme-accent-light: #FFEC99; }
+
+.theme-ocean { --theme-bg: #E7F5FF; --theme-accent: #1C7ED6; --theme-weekend: #D0EBFF; --theme-accent-light: #A5D8FF; }
+
+.theme-sage { --theme-bg: #F4F5F0; --theme-accent: #6B8E23; --theme-weekend: #E9ECEF; --theme-accent-light: #E1EEDD; }
+
+.theme-amber { --theme-bg: #FFF4E6; --theme-accent: #FF922B; --theme-weekend: #FFE8CC; --theme-accent-light: #FFD8A8; }
+
+.theme-copper { --theme-bg: #FAF6F3; --theme-accent: #C28E7E; --theme-weekend: #F0F4F8; --theme-accent-light: #FFEDD5; }
+
+.theme-mist { --theme-bg: #F8F9FA; --theme-accent: #868E96; --theme-weekend: #F1F3F5; --theme-accent-light: #E9ECEF; }
+
+.theme-pine { --theme-bg: #EBFBEE; --theme-accent: #2B8A3E; --theme-weekend: #D3F9D8; --theme-accent-light: #B2F2BB; }
